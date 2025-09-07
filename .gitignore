@@ -1,0 +1,42 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.npz
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter and notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE settings (PyCharm/IntelliJ IDEA)
+.idea/
+*.iml
+
+# VSCode (if you ever use it)
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Results / large experiment outputs (if you commit them separately)
+results/
+*.tar
+*.gz
